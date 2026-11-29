@@ -93,13 +93,13 @@ The project includes an interactive Streamlit application that allows users to:
 
 ### Live Demo
 
-[Click here to try the live application](YOUR_STREAMLIT_APP_LINK)
+[Click here to try the live application](https://medical-insurance-cost-prediction-9rv3kbdkqsalrndzxn2bup.streamlit.app/)
 
 ### Application Screenshots
 
 Add your Streamlit application screenshots below:
 
-![Medical Insurance Cost Prediction App](screenshots/app.png)
+![Medical Insurance Cost Prediction App](https://medical-insurance-cost-prediction-9rv3kbdkqsalrndzxn2bup.streamlit.app/)
 
 ## 🛠️ Technologies Used
 
